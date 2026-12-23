@@ -1,0 +1,3 @@
+/home/wi/Programming/map_maker/build/CMakeFiles/MAPMAKER.dir
+/home/wi/Programming/map_maker/build/CMakeFiles/edit_cache.dir
+/home/wi/Programming/map_maker/build/CMakeFiles/rebuild_cache.dir

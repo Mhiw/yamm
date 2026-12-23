@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/wi/Programming/map_maker/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

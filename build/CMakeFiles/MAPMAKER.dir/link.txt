@@ -1,0 +1,1 @@
+/bin/cc -g -Wl,--dependency-file=CMakeFiles/MAPMAKER.dir/link.d CMakeFiles/MAPMAKER.dir/deps/src/stb_image_write.c.o CMakeFiles/MAPMAKER.dir/src/main.c.o CMakeFiles/MAPMAKER.dir/src/map.c.o CMakeFiles/MAPMAKER.dir/src/renderer.c.o -o MAPMAKER  /usr/lib/libSDL2main.a /usr/lib/libSDL2-2.0.so.0.3200.74 /usr/lib/libSDL2_image.so /usr/lib/libSDL2_ttf.so -lm
