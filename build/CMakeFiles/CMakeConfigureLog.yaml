@@ -36,6 +36,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     searched_directories:
       - "/home/wi/Documents/emsdk/uname"
@@ -59,15 +61,17 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
       - "CMakeLists.txt:8 (project)"
     message: |
-      The system is: Linux - 6.19.9-zen1-1-zen - x86_64
+      The system is: Linux - 7.3.8-zen1-1-zen - x86_64
   -
     kind: "find-v1"
     backtrace:
@@ -105,6 +109,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     searched_directories:
       - "/home/wi/Documents/emsdk/gmake"
@@ -123,6 +129,8 @@ events:
       - "/usr/bin/site_perl/gmake"
       - "/usr/bin/vendor_perl/gmake"
       - "/usr/bin/core_perl/gmake"
+      - "/home/wi/.local/share/pnpm/bin/gmake"
+      - "/opt/rocm/bin/gmake"
       - "/home/wi/.spicetify/gmake"
       - "/home/wi/Documents/emsdk/make"
       - "/home/wi/Documents/emsdk/upstream/emscripten/make"
@@ -145,6 +153,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
@@ -172,6 +182,7 @@ events:
       - "xlc"
       - "icx"
       - "clang"
+      - "dpclang"
     candidate_directories:
       - "/home/wi/Documents/emsdk/"
       - "/home/wi/Documents/emsdk/upstream/emscripten/"
@@ -189,6 +200,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     searched_directories:
       - "/home/wi/Documents/emsdk/cc"
@@ -212,13 +225,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
       - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
       - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
       - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
@@ -257,6 +272,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
@@ -279,13 +296,13 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/wi/Programming/map_maker/build/CMakeFiles/4.3.0/CompilerIdC/a.out
+        /home/wi/Programming/yamm/build/CMakeFiles/4.5.1/CompilerIdC/a.out
       
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_AR"
@@ -317,6 +334,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/ar"
     search_context:
@@ -337,13 +356,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_RANLIB"
@@ -375,6 +396,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/ranlib"
     search_context:
@@ -395,13 +418,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_STRIP"
@@ -433,6 +458,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/strip"
     search_context:
@@ -453,13 +480,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_LINKER"
@@ -491,6 +520,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/ld"
     search_context:
@@ -511,13 +542,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_NM"
@@ -549,6 +582,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/nm"
     search_context:
@@ -569,13 +604,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_OBJDUMP"
@@ -607,6 +644,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/objdump"
     search_context:
@@ -627,13 +666,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_OBJCOPY"
@@ -665,6 +706,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/objcopy"
     search_context:
@@ -685,13 +728,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_READELF"
@@ -723,6 +768,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/readelf"
     search_context:
@@ -743,13 +790,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_DLLTOOL"
@@ -781,6 +830,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     searched_directories:
       - "/bin/dlltool"
@@ -799,6 +850,8 @@ events:
       - "/usr/bin/site_perl/dlltool"
       - "/usr/bin/vendor_perl/dlltool"
       - "/usr/bin/core_perl/dlltool"
+      - "/home/wi/.local/share/pnpm/bin/dlltool"
+      - "/opt/rocm/bin/dlltool"
       - "/home/wi/.spicetify/dlltool"
     found: false
     search_context:
@@ -819,13 +872,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_ADDR2LINE"
@@ -857,6 +912,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     found: "/bin/addr2line"
     search_context:
@@ -877,13 +934,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_TAPI"
@@ -915,6 +974,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     searched_directories:
       - "/bin/tapi"
@@ -933,6 +994,8 @@ events:
       - "/usr/bin/site_perl/tapi"
       - "/usr/bin/vendor_perl/tapi"
       - "/usr/bin/core_perl/tapi"
+      - "/home/wi/.local/share/pnpm/bin/tapi"
+      - "/opt/rocm/bin/tapi"
       - "/home/wi/.spicetify/tapi"
     found: false
     search_context:
@@ -953,13 +1016,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
       - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_C_COMPILER_AR"
@@ -973,9 +1038,9 @@ events:
       CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
       CMAKE_FIND_USE_INSTALL_PREFIX: true
     names:
-      - "gcc-ar-15.2"
-      - "gcc-ar-15"
-      - "gcc-ar15"
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
       - "gcc-ar"
     candidate_directories:
       - "/bin/"
@@ -994,59 +1059,13 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     searched_directories:
-      - "/bin/gcc-ar-15.2"
-      - "/home/wi/Documents/emsdk/gcc-ar-15.2"
-      - "/home/wi/Documents/emsdk/upstream/emscripten/gcc-ar-15.2"
-      - "/home/wi/bin/gcc-ar-15.2"
-      - "/home/wi/.local/bin/gcc-ar-15.2"
-      - "/usr/local/bin/gcc-ar-15.2"
-      - "/home/wi/aseprite/aseprite/bin/gcc-ar-15.2"
-      - "/home/wi/.cargo/bin/gcc-ar-15.2"
-      - "/home/wi/.local/share/nvim/mason/bin/gcc-ar-15.2"
-      - "/usr/bin/gcc-ar-15.2"
-      - "/usr/local/sbin/gcc-ar-15.2"
-      - "/var/lib/flatpak/exports/bin/gcc-ar-15.2"
-      - "/usr/lib/jvm/default/bin/gcc-ar-15.2"
-      - "/usr/bin/site_perl/gcc-ar-15.2"
-      - "/usr/bin/vendor_perl/gcc-ar-15.2"
-      - "/usr/bin/core_perl/gcc-ar-15.2"
-      - "/home/wi/.spicetify/gcc-ar-15.2"
-      - "/bin/gcc-ar-15"
-      - "/home/wi/Documents/emsdk/gcc-ar-15"
-      - "/home/wi/Documents/emsdk/upstream/emscripten/gcc-ar-15"
-      - "/home/wi/bin/gcc-ar-15"
-      - "/home/wi/.local/bin/gcc-ar-15"
-      - "/usr/local/bin/gcc-ar-15"
-      - "/home/wi/aseprite/aseprite/bin/gcc-ar-15"
-      - "/home/wi/.cargo/bin/gcc-ar-15"
-      - "/home/wi/.local/share/nvim/mason/bin/gcc-ar-15"
-      - "/usr/bin/gcc-ar-15"
-      - "/usr/local/sbin/gcc-ar-15"
-      - "/var/lib/flatpak/exports/bin/gcc-ar-15"
-      - "/usr/lib/jvm/default/bin/gcc-ar-15"
-      - "/usr/bin/site_perl/gcc-ar-15"
-      - "/usr/bin/vendor_perl/gcc-ar-15"
-      - "/usr/bin/core_perl/gcc-ar-15"
-      - "/home/wi/.spicetify/gcc-ar-15"
-      - "/bin/gcc-ar15"
-      - "/home/wi/Documents/emsdk/gcc-ar15"
-      - "/home/wi/Documents/emsdk/upstream/emscripten/gcc-ar15"
-      - "/home/wi/bin/gcc-ar15"
-      - "/home/wi/.local/bin/gcc-ar15"
-      - "/usr/local/bin/gcc-ar15"
-      - "/home/wi/aseprite/aseprite/bin/gcc-ar15"
-      - "/home/wi/.cargo/bin/gcc-ar15"
-      - "/home/wi/.local/share/nvim/mason/bin/gcc-ar15"
-      - "/usr/bin/gcc-ar15"
-      - "/usr/local/sbin/gcc-ar15"
-      - "/var/lib/flatpak/exports/bin/gcc-ar15"
-      - "/usr/lib/jvm/default/bin/gcc-ar15"
-      - "/usr/bin/site_perl/gcc-ar15"
-      - "/usr/bin/vendor_perl/gcc-ar15"
-      - "/usr/bin/core_perl/gcc-ar15"
-      - "/home/wi/.spicetify/gcc-ar15"
+      - "/bin/gcc-ar-16.2"
+      - "/bin/gcc-ar-16"
+      - "/bin/gcc-ar16"
     found: "/bin/gcc-ar"
     search_context:
       ENV{PATH}:
@@ -1066,13 +1085,15 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
       - "CMakeLists.txt:8 (project)"
     mode: "program"
     variable: "CMAKE_C_COMPILER_RANLIB"
@@ -1086,9 +1107,9 @@ events:
       CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
       CMAKE_FIND_USE_INSTALL_PREFIX: true
     names:
-      - "gcc-ranlib-15.2"
-      - "gcc-ranlib-15"
-      - "gcc-ranlib15"
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
       - "gcc-ranlib"
     candidate_directories:
       - "/bin/"
@@ -1107,59 +1128,13 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
     searched_directories:
-      - "/bin/gcc-ranlib-15.2"
-      - "/home/wi/Documents/emsdk/gcc-ranlib-15.2"
-      - "/home/wi/Documents/emsdk/upstream/emscripten/gcc-ranlib-15.2"
-      - "/home/wi/bin/gcc-ranlib-15.2"
-      - "/home/wi/.local/bin/gcc-ranlib-15.2"
-      - "/usr/local/bin/gcc-ranlib-15.2"
-      - "/home/wi/aseprite/aseprite/bin/gcc-ranlib-15.2"
-      - "/home/wi/.cargo/bin/gcc-ranlib-15.2"
-      - "/home/wi/.local/share/nvim/mason/bin/gcc-ranlib-15.2"
-      - "/usr/bin/gcc-ranlib-15.2"
-      - "/usr/local/sbin/gcc-ranlib-15.2"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib-15.2"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib-15.2"
-      - "/usr/bin/site_perl/gcc-ranlib-15.2"
-      - "/usr/bin/vendor_perl/gcc-ranlib-15.2"
-      - "/usr/bin/core_perl/gcc-ranlib-15.2"
-      - "/home/wi/.spicetify/gcc-ranlib-15.2"
-      - "/bin/gcc-ranlib-15"
-      - "/home/wi/Documents/emsdk/gcc-ranlib-15"
-      - "/home/wi/Documents/emsdk/upstream/emscripten/gcc-ranlib-15"
-      - "/home/wi/bin/gcc-ranlib-15"
-      - "/home/wi/.local/bin/gcc-ranlib-15"
-      - "/usr/local/bin/gcc-ranlib-15"
-      - "/home/wi/aseprite/aseprite/bin/gcc-ranlib-15"
-      - "/home/wi/.cargo/bin/gcc-ranlib-15"
-      - "/home/wi/.local/share/nvim/mason/bin/gcc-ranlib-15"
-      - "/usr/bin/gcc-ranlib-15"
-      - "/usr/local/sbin/gcc-ranlib-15"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib-15"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib-15"
-      - "/usr/bin/site_perl/gcc-ranlib-15"
-      - "/usr/bin/vendor_perl/gcc-ranlib-15"
-      - "/usr/bin/core_perl/gcc-ranlib-15"
-      - "/home/wi/.spicetify/gcc-ranlib-15"
-      - "/bin/gcc-ranlib15"
-      - "/home/wi/Documents/emsdk/gcc-ranlib15"
-      - "/home/wi/Documents/emsdk/upstream/emscripten/gcc-ranlib15"
-      - "/home/wi/bin/gcc-ranlib15"
-      - "/home/wi/.local/bin/gcc-ranlib15"
-      - "/usr/local/bin/gcc-ranlib15"
-      - "/home/wi/aseprite/aseprite/bin/gcc-ranlib15"
-      - "/home/wi/.cargo/bin/gcc-ranlib15"
-      - "/home/wi/.local/share/nvim/mason/bin/gcc-ranlib15"
-      - "/usr/bin/gcc-ranlib15"
-      - "/usr/local/sbin/gcc-ranlib15"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib15"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib15"
-      - "/usr/bin/site_perl/gcc-ranlib15"
-      - "/usr/bin/vendor_perl/gcc-ranlib15"
-      - "/usr/bin/core_perl/gcc-ranlib15"
-      - "/home/wi/.spicetify/gcc-ranlib15"
+      - "/bin/gcc-ranlib-16.2"
+      - "/bin/gcc-ranlib-16"
+      - "/bin/gcc-ranlib16"
     found: "/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
@@ -1179,239 +1154,237 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
   -
     kind: "try_compile-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
       - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:8 (project)"
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-uyc1Ec"
-      binary: "/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-uyc1Ec"
+      source: "/home/wi/Programming/yamm/build/CMakeFiles/CMakeScratch/TryCompile-2uIgxB"
+      binary: "/home/wi/Programming/yamm/build/CMakeFiles/CMakeScratch/TryCompile-2uIgxB"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "CMAKE_C_ABI_COMPILED"
-      cached: true
+      cached: false
       stdout: |
-        Change Dir: '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-uyc1Ec'
+        Change Dir: '/home/wi/Programming/yamm/build/CMakeFiles/CMakeScratch/TryCompile-2uIgxB'
         
-        Run Build Command(s): /bin/cmake -E env VERBOSE=1 /bin/make -f Makefile cmTC_7ab91/fast
-        /bin/make  -f CMakeFiles/cmTC_7ab91.dir/build.make CMakeFiles/cmTC_7ab91.dir/build
-        make[1]: Entering directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-uyc1Ec'
-        Building C object CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o
-        /bin/cc   -std=gnu99   -v -o CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /bin/cmake -E env VERBOSE=1 /bin/make -f Makefile cmTC_5becb/fast
+        /bin/make  -f CMakeFiles/cmTC_5becb.dir/build.make CMakeFiles/cmTC_5becb.dir/build
+        make[1]: Entering directory '/home/wi/Programming/yamm/build/CMakeFiles/CMakeScratch/TryCompile-2uIgxB'
+        Building C object CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o
+        /bin/cc   -std=gnu99   -v -o CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/bin/cc
         Target: x86_64-pc-linux-gnu
-        Configured with: /build/gcc/src/gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror
+        Configured with: ../gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 15.2.1 20260209 (GCC) 
-        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7ab91.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_7ab91.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -std=gnu99 -version -o /tmp/ccJ4cNob.s
-        GNU C99 (GCC) version 15.2.1 20260209 (x86_64-pc-linux-gnu)
-        	compiled by GNU C version 15.2.1 20260209, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        gcc version 16.2.1 20260810 (GCC) 
+        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5becb.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_5becb.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -std=gnu99 -version -o /tmp/ccqZeFJs.s
+        GNU C99 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 16.2.1 20260810, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../x86_64-pc-linux-gnu/include"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../x86_64-pc-linux-gnu/include"
         #include "..." search starts here:
         #include <...> search starts here:
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/include
          /usr/local/include
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed
          /usr/include
         End of search list.
-        Compiler executable checksum: 4a3176b8a5098bb872007d0a1d5e5fb3
-        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7ab91.dir/'
-         as -v --64 -o CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o /tmp/ccJ4cNob.s
-        GNU assembler version 2.46 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46
-        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_7ab91
-        /bin/cmake -E cmake_link_script CMakeFiles/cmTC_7ab91.dir/link.txt --verbose=1
+        Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532
+        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5becb.dir/'
+         as -v --64 -o CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o /tmp/ccqZeFJs.s
+        GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47
+        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_5becb
+        /bin/cmake -E cmake_link_script CMakeFiles/cmTC_5becb.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/bin/cc
-        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper
         Target: x86_64-pc-linux-gnu
-        Configured with: /build/gcc/src/gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror
+        Configured with: ../gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 15.2.1 20260209 (GCC) 
-        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7ab91' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7ab91.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDOdMvY.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_7ab91 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
-        collect2 version 15.2.1 20260209
-        /bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDOdMvY.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_7ab91 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
-        GNU ld (GNU Binutils) 2.46
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7ab91' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7ab91.'
-        /bin/cc  -v -Wl,-v CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o -o cmTC_7ab91
-        make[1]: Leaving directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-uyc1Ec'
+        gcc version 16.2.1 20260810 (GCC) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5becb' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5becb.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccA9uXFa.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5becb /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        collect2 version 16.2.1 20260810
+        /bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccA9uXFa.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5becb /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        GNU ld (GNU Binutils) 2.47
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5becb' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5becb.'
+        /bin/cc  -v -Wl,-v CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -o cmTC_5becb
+        make[1]: Leaving directory '/home/wi/Programming/yamm/build/CMakeFiles/CMakeScratch/TryCompile-2uIgxB'
         
       exitCode: 0
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
       - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:8 (project)"
     message: |
       Parsed C implicit include dir info: rv=done
         found start of include info
         found start of implicit include info
-          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include]
+          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
           add: [/usr/local/include]
-          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed]
           add: [/usr/include]
         end of search list found
-        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include]
+        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
         collapse include dir [/usr/local/include] ==> [/usr/local/include]
-        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed]
         collapse include dir [/usr/include] ==> [/usr/include]
-        implicit include dirs: [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include;/usr/local/include;/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed;/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include;/usr/local/include;/usr/include]
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
       - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:8 (project)"
     message: |
       Parsed C implicit link information:
-        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-uyc1Ec']
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/home/wi/Programming/yamm/build/CMakeFiles/CMakeScratch/TryCompile-2uIgxB']
         ignore line: []
-        ignore line: [Run Build Command(s): /bin/cmake -E env VERBOSE=1 /bin/make -f Makefile cmTC_7ab91/fast]
-        ignore line: [/bin/make  -f CMakeFiles/cmTC_7ab91.dir/build.make CMakeFiles/cmTC_7ab91.dir/build]
-        ignore line: [make[1]: Entering directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-uyc1Ec']
-        ignore line: [Building C object CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/bin/cc   -std=gnu99   -v -o CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /bin/cmake -E env VERBOSE=1 /bin/make -f Makefile cmTC_5becb/fast]
+        ignore line: [/bin/make  -f CMakeFiles/cmTC_5becb.dir/build.make CMakeFiles/cmTC_5becb.dir/build]
+        ignore line: [make[1]: Entering directory '/home/wi/Programming/yamm/build/CMakeFiles/CMakeScratch/TryCompile-2uIgxB']
+        ignore line: [Building C object CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/bin/cc   -std=gnu99   -v -o CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/bin/cc]
         ignore line: [Target: x86_64-pc-linux-gnu]
-        ignore line: [Configured with: /build/gcc/src/gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror]
+        ignore line: [Configured with: ../gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 15.2.1 20260209 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7ab91.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_7ab91.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -std=gnu99 -version -o /tmp/ccJ4cNob.s]
-        ignore line: [GNU C99 (GCC) version 15.2.1 20260209 (x86_64-pc-linux-gnu)]
-        ignore line: [	compiled by GNU C version 15.2.1 20260209  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: [gcc version 16.2.1 20260810 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5becb.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_5becb.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -std=gnu99 -version -o /tmp/ccqZeFJs.s]
+        ignore line: [GNU C99 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 16.2.1 20260810  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../x86_64-pc-linux-gnu/include"]
         ignore line: [#include "..." search starts here:]
         ignore line: [#include <...> search starts here:]
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include]
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
         ignore line: [ /usr/local/include]
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed]
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: 4a3176b8a5098bb872007d0a1d5e5fb3]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7ab91.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o /tmp/ccJ4cNob.s]
-        ignore line: [GNU assembler version 2.46 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_7ab91]
-        ignore line: [/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7ab91.dir/link.txt --verbose=1]
+        ignore line: [Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5becb.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o /tmp/ccqZeFJs.s]
+        ignore line: [GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_5becb]
+        ignore line: [/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5becb.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/bin/cc]
-        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper]
         ignore line: [Target: x86_64-pc-linux-gnu]
-        ignore line: [Configured with: /build/gcc/src/gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror]
+        ignore line: [Configured with: ../gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 15.2.1 20260209 (GCC) ]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7ab91' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7ab91.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDOdMvY.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_7ab91 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2] ==> ignore
-          arg [-plugin] ==> ignore
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so] ==> ignore
-          arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccDOdMvY.res] ==> ignore
+        ignore line: [gcc version 16.2.1 20260810 (GCC) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5becb' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5becb.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccA9uXFa.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5becb /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccA9uXFa.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
-          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
-          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
           arg [--build-id] ==> ignore
           arg [--eh-frame-hdr] ==> ignore
           arg [--hash-style=gnu] ==> ignore
           arg [-m] ==> ignore
           arg [elf_x86_64] ==> ignore
-          arg [-dynamic-linker] ==> ignore
-          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
           arg [-pie] ==> ignore
-          arg [-o] ==> ignore
-          arg [cmTC_7ab91] ==> ignore
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o]
-          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1]
-          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib]
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_5becb] ==> skip value of -o
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16]
+          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib]
           arg [-L/lib/../lib] ==> dir [/lib/../lib]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
-          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../..] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../..]
+          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..]
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
-          arg [--push-state] ==> ignore
-          arg [--as-needed] ==> ignore
-          arg [-lgcc_s] ==> lib [gcc_s]
-          arg [--pop-state] ==> ignore
+          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
+          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
           arg [-lc] ==> lib [c]
           arg [-lgcc] ==> lib [gcc]
-          arg [--push-state] ==> ignore
-          arg [--as-needed] ==> ignore
-          arg [-lgcc_s] ==> lib [gcc_s]
-          arg [--pop-state] ==> ignore
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
-        ignore line: [collect2 version 15.2.1 20260209]
-        ignore line: [/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDOdMvY.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_7ab91 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_7ab91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
-        linker tool for 'C': /bin/ld
-        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
-        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
-        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o] ==> [/usr/lib/crtn.o]
-        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1]
-        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib] ==> [/usr/lib]
+          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        ignore line: [collect2 version 16.2.1 20260810]
+        link line: [/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccA9uXFa.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5becb /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/bin/ld]
+        link line: [/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccA9uXFa.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5becb /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccA9uXFa.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5becb /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5becb.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        linker tool for 'C': /bin/ld -m;elf_x86_64
+        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> [/usr/lib/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/16]
+        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib] ==> [/usr/lib]
         collapse library dir [/lib/../lib] ==> [/lib]
         collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
-        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../..] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..] ==> [/usr/lib]
         collapse library dir [/lib] ==> [/lib]
         collapse library dir [/usr/lib] ==> [/usr/lib]
-        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
-        implicit objs: [/usr/lib/Scrt1.o;/usr/lib/crti.o;/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o;/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o;/usr/lib/crtn.o]
-        implicit dirs: [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1;/usr/lib;/lib]
+        implicit libs: [gcc;gcc_s_asneeded;atomic_asneeded;c;gcc;gcc_s_asneeded]
+        implicit objs: [/usr/lib/Scrt1.o;/usr/lib/crti.o;/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o;/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o;/usr/lib/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-pc-linux-gnu/16;/usr/lib;/lib]
         implicit fwks: []
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
       - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:8 (project)"
     message: |
       Running the C compiler's linker: "/bin/ld" "-v"
-      GNU ld (GNU Binutils) 2.46
+      GNU ld (GNU Binutils) 2.47
   -
     kind: "find_package-v1"
     backtrace:
@@ -1454,27 +1427,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/SDL2Config.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/SDL2Config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/sdl2-config.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/sdl2-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/SDL2.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/SDL2.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/sdl2.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/sdl2.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/SDL2.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/SDL2.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/sdl2.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/sdl2.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1584,7 +1557,7 @@ events:
     found:
       path: "/lib/cmake/SDL2/SDL2Config.cmake"
       mode: "config"
-      version: "2.32.64"
+      version: "2.32.74"
     search_context:
       ENV{PATH}:
         - "/home/wi/Documents/emsdk"
@@ -1603,6 +1576,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1653,6 +1628,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -1683,6 +1660,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -1705,6 +1684,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1757,6 +1738,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/include/"
       - "/usr/local/"
@@ -1787,6 +1770,8 @@ events:
       - "/usr/bin/site_perl/webp/decode.h"
       - "/usr/bin/vendor_perl/webp/decode.h"
       - "/usr/bin/core_perl/webp/decode.h"
+      - "/home/wi/.local/share/pnpm/bin/webp/decode.h"
+      - "/opt/rocm/bin/webp/decode.h"
       - "/home/wi/.spicetify/webp/decode.h"
       - "/usr/local/include/webp/decode.h"
       - "/usr/local/webp/decode.h"
@@ -1809,6 +1794,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1861,6 +1848,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -1891,6 +1880,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -1913,6 +1904,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1965,6 +1958,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/include/"
       - "/usr/local/"
@@ -1995,6 +1990,8 @@ events:
       - "/usr/bin/site_perl/webp/demux.h"
       - "/usr/bin/vendor_perl/webp/demux.h"
       - "/usr/bin/core_perl/webp/demux.h"
+      - "/home/wi/.local/share/pnpm/bin/webp/demux.h"
+      - "/opt/rocm/bin/webp/demux.h"
       - "/home/wi/.spicetify/webp/demux.h"
       - "/usr/local/include/webp/demux.h"
       - "/usr/local/webp/demux.h"
@@ -2017,6 +2014,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2073,19 +2072,19 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/libavifConfig.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/libavifConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/libavif-config.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/libavif-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/libavif.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/libavif.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/libavif.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/libavif.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2151,7 +2150,7 @@ events:
     found:
       path: "/lib/cmake/libavif/libavif-config.cmake"
       mode: "config"
-      version: "1.4.1"
+      version: "1.4.2"
     search_context:
       ENV{PATH}:
         - "/home/wi/Documents/emsdk"
@@ -2170,6 +2169,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2230,27 +2231,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/TiffConfig.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/TiffConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/tiff-config.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/tiff-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/Tiff.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/Tiff.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/tiff.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/tiff.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/Tiff.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/Tiff.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/tiff.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/tiff.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2333,10 +2334,14 @@ events:
         path: "/share/cps/tiff.cps"
         mode: "cps"
         reason: "no_exist"
+      -
+        path: "/lib/cmake/tiff/TiffConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
     found:
-      path: "/lib/cmake/tiff/TiffConfig.cmake"
+      path: "/lib/cmake/tiff/tiff-config.cmake"
       mode: "config"
-      version: "4.7.1"
+      version: "4.7.2"
     search_context:
       ENV{PATH}:
         - "/home/wi/Documents/emsdk"
@@ -2355,6 +2360,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2405,6 +2412,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/include/"
       - "/usr/local/"
@@ -2435,6 +2444,8 @@ events:
       - "/usr/bin/site_perl/jpeglib.h"
       - "/usr/bin/vendor_perl/jpeglib.h"
       - "/usr/bin/core_perl/jpeglib.h"
+      - "/home/wi/.local/share/pnpm/bin/jpeglib.h"
+      - "/opt/rocm/bin/jpeglib.h"
       - "/home/wi/.spicetify/jpeglib.h"
       - "/usr/local/include/jpeglib.h"
       - "/usr/local/jpeglib.h"
@@ -2457,6 +2468,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2512,6 +2525,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2590,6 +2605,14 @@ events:
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
@@ -2621,6 +2644,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2676,6 +2701,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2754,6 +2781,14 @@ events:
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
@@ -2825,6 +2860,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2877,6 +2914,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2907,6 +2946,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2929,6 +2970,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2981,6 +3024,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/include/"
       - "/usr/local/"
@@ -3011,6 +3056,8 @@ events:
       - "/usr/bin/site_perl/jxl/decode.h"
       - "/usr/bin/vendor_perl/jxl/decode.h"
       - "/usr/bin/core_perl/jxl/decode.h"
+      - "/home/wi/.local/share/pnpm/bin/jxl/decode.h"
+      - "/opt/rocm/bin/jxl/decode.h"
       - "/home/wi/.spicetify/jxl/decode.h"
       - "/usr/local/include/jxl/decode.h"
       - "/usr/local/jxl/decode.h"
@@ -3033,6 +3080,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3102,6 +3151,10 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/include/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/include/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/include/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/include/"
       - "/home/wi/.spicetify/"
       - "/usr/local/include/include/"
@@ -3163,6 +3216,10 @@ events:
       - "/usr/bin/vendor_perl/zlib.h"
       - "/usr/bin/core_perl/include/zlib.h"
       - "/usr/bin/core_perl/zlib.h"
+      - "/home/wi/.local/share/pnpm/bin/include/zlib.h"
+      - "/home/wi/.local/share/pnpm/bin/zlib.h"
+      - "/opt/rocm/bin/include/zlib.h"
+      - "/opt/rocm/bin/zlib.h"
       - "/home/wi/.spicetify/include/zlib.h"
       - "/home/wi/.spicetify/zlib.h"
       - "/usr/local/include/include/zlib.h"
@@ -3189,6 +3246,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3265,6 +3324,10 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/lib/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/lib/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/lib/"
@@ -3550,6 +3613,38 @@ events:
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/lib/"
       - "/home/wi/.spicetify/lib/"
       - "/home/wi/.spicetify/lib/"
@@ -3625,6 +3720,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3702,6 +3799,10 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/lib/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/lib/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/lib/"
@@ -4019,6 +4120,42 @@ events:
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/lib/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/lib/"
       - "/home/wi/.spicetify/lib/"
       - "/home/wi/.spicetify/lib/"
@@ -4290,6 +4427,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -4454,6 +4593,22 @@ events:
       - "/usr/bin/core_perl/include/libpng14/"
       - "/usr/bin/core_perl/include/libpng12/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng/"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng18/"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng17/"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng16/"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng15/"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng14/"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng12/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/include/libpng/"
+      - "/opt/rocm/bin/include/libpng18/"
+      - "/opt/rocm/bin/include/libpng17/"
+      - "/opt/rocm/bin/include/libpng16/"
+      - "/opt/rocm/bin/include/libpng15/"
+      - "/opt/rocm/bin/include/libpng14/"
+      - "/opt/rocm/bin/include/libpng12/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/include/libpng/"
       - "/home/wi/.spicetify/include/libpng18/"
       - "/home/wi/.spicetify/include/libpng17/"
@@ -4695,6 +4850,22 @@ events:
       - "/usr/bin/core_perl/include/libpng14/png.h"
       - "/usr/bin/core_perl/include/libpng12/png.h"
       - "/usr/bin/core_perl/png.h"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng/png.h"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng18/png.h"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng17/png.h"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng16/png.h"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng15/png.h"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng14/png.h"
+      - "/home/wi/.local/share/pnpm/bin/include/libpng12/png.h"
+      - "/home/wi/.local/share/pnpm/bin/png.h"
+      - "/opt/rocm/bin/include/libpng/png.h"
+      - "/opt/rocm/bin/include/libpng18/png.h"
+      - "/opt/rocm/bin/include/libpng17/png.h"
+      - "/opt/rocm/bin/include/libpng16/png.h"
+      - "/opt/rocm/bin/include/libpng15/png.h"
+      - "/opt/rocm/bin/include/libpng14/png.h"
+      - "/opt/rocm/bin/include/libpng12/png.h"
+      - "/opt/rocm/bin/png.h"
       - "/home/wi/.spicetify/include/libpng/png.h"
       - "/home/wi/.spicetify/include/libpng18/png.h"
       - "/home/wi/.spicetify/include/libpng17/png.h"
@@ -4745,6 +4916,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -4816,6 +4989,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -5151,6 +5326,46 @@ events:
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
@@ -5230,6 +5445,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -5299,6 +5516,8 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -5602,6 +5821,42 @@ events:
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
       - "/usr/bin/core_perl/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/home/wi/.local/share/pnpm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
+      - "/opt/rocm/bin/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
       - "/home/wi/.spicetify/"
@@ -5873,6 +6128,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -5929,27 +6186,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/SDL2_imageConfig.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/SDL2_imageConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/sdl2_image-config.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/sdl2_image-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/SDL2_image.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/SDL2_image.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/sdl2_image.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/sdl2_image.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/SDL2_image.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/SDL2_image.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/sdl2_image.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/sdl2_image.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -6039,7 +6296,7 @@ events:
     found:
       path: "/lib/cmake/SDL2_image/sdl2_image-config.cmake"
       mode: "config"
-      version: "2.8.8"
+      version: "2.8.12"
     search_context:
       ENV{PATH}:
         - "/home/wi/Documents/emsdk"
@@ -6058,6 +6315,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -6112,27 +6371,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/SDL2_ttfConfig.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/SDL2_ttfConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/sdl2_ttf-config.cmake"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/sdl2_ttf-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/SDL2_ttf.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/SDL2_ttf.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/lib/cps/sdl2_ttf.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/lib/cps/sdl2_ttf.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/SDL2_ttf.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/SDL2_ttf.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/wi/Programming/map_maker/build/CMakeFiles/pkgRedirects/share/cps/sdl2_ttf.cps"
+        path: "/home/wi/Programming/yamm/build/CMakeFiles/pkgRedirects/share/cps/sdl2_ttf.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -6241,6 +6500,8 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/home/wi/.local/share/pnpm/bin"
+        - "/opt/rocm/bin"
         - "/home/wi/.spicetify"
         - "/home/wi/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -6253,315 +6514,4 @@ events:
         - "/usr/X11R6"
         - "/usr/pkg"
         - "/opt"
-...
-
----
-events:
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
-      - "CMakeLists.txt:8 (project)"
-    message: |
-      The system is: Linux - 7.3.5-zen1-1-zen - x86_64
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:8 (project)"
-    mode: "file"
-    variable: "src_in"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "CMakeCCompilerId.c.in"
-    candidate_directories:
-      - "/usr/share/cmake/Modules/"
-    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
-    search_context:
-      ENV{PATH}:
-        - "/home/wi/Documents/emsdk"
-        - "/home/wi/Documents/emsdk/upstream/emscripten"
-        - "/bin"
-        - "/home/wi/bin"
-        - "/home/wi/.local/bin"
-        - "/usr/local/bin"
-        - "/home/wi/aseprite/aseprite/bin/"
-        - "/home/wi/.cargo/bin"
-        - "/home/wi/.local/share/nvim/mason/bin"
-        - "/usr/bin"
-        - "/usr/local/sbin"
-        - "/var/lib/flatpak/exports/bin"
-        - "/usr/lib/jvm/default/bin"
-        - "/usr/bin/site_perl"
-        - "/usr/bin/vendor_perl"
-        - "/usr/bin/core_perl"
-        - "/home/wi/.local/share/pnpm/bin"
-        - "/opt/rocm/bin"
-        - "/home/wi/.spicetify"
-        - "/home/wi/.spicetify"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:8 (project)"
-    message: |
-      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
-      Compiler: /bin/cc 
-      Build flags: 
-      Id flags:  
-      
-      The output was:
-      0
-      
-      
-      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
-      
-      The C compiler identification is GNU, found in:
-        /home/wi/Programming/map_maker/build/CMakeFiles/4.5.1/CompilerIdC/a.out
-      
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
-      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:8 (project)"
-    checks:
-      - "Detecting C compiler ABI info"
-    directories:
-      source: "/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8"
-      binary: "/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8"
-    cmakeVariables:
-      CMAKE_C_FLAGS: ""
-      CMAKE_C_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "CMAKE_C_ABI_COMPILED"
-      cached: false
-      stdout: |
-        Change Dir: '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8'
-        
-        Run Build Command(s): /bin/cmake -E env VERBOSE=1 /bin/make -f Makefile cmTC_1e5c9/fast
-        make[1]: Entering directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8'
-        /bin/make  -f CMakeFiles/cmTC_1e5c9.dir/build.make CMakeFiles/cmTC_1e5c9.dir/build
-        make[2]: Entering directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8'
-        Building C object CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o
-        /bin/cc   -std=gnu99   -v -o CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
-        Using built-in specs.
-        COLLECT_GCC=/bin/cc
-        Target: x86_64-pc-linux-gnu
-        Configured with: ../gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror
-        Thread model: posix
-        Supported LTO compression algorithms: zlib zstd
-        gcc version 16.2.1 20260810 (GCC) 
-        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e5c9.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_1e5c9.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -std=gnu99 -version -o /tmp/cc1xTcm5.s
-        GNU C99 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)
-        	compiled by GNU C version 16.2.1 20260810, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
-        
-        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/include-fixed"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../x86_64-pc-linux-gnu/include"
-        #include "..." search starts here:
-        #include <...> search starts here:
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/include
-         /usr/local/include
-         /usr/include
-        End of search list.
-        Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532
-        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e5c9.dir/'
-         as -v --64 -o CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o /tmp/cc1xTcm5.s
-        GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47
-        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_1e5c9
-        /bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e5c9.dir/link.txt --verbose=1
-        Using built-in specs.
-        COLLECT_GCC=/bin/cc
-        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper
-        Target: x86_64-pc-linux-gnu
-        Configured with: ../gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror
-        Thread model: posix
-        Supported LTO compression algorithms: zlib zstd
-        gcc version 16.2.1 20260810 (GCC) 
-        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1e5c9' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1e5c9.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2MoboH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1e5c9 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
-        collect2 version 16.2.1 20260810
-        /bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2MoboH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1e5c9 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
-        GNU ld (GNU Binutils) 2.47
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1e5c9' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1e5c9.'
-        /bin/cc  -v -Wl,-v CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -o cmTC_1e5c9
-        make[2]: Leaving directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8'
-        make[1]: Leaving directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8'
-        
-      exitCode: 0
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
-      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:8 (project)"
-    message: |
-      Parsed C implicit include dir info: rv=done
-        found start of include info
-        found start of implicit include info
-          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
-          add: [/usr/local/include]
-          add: [/usr/include]
-        end of search list found
-        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
-        collapse include dir [/usr/local/include] ==> [/usr/local/include]
-        collapse include dir [/usr/include] ==> [/usr/include]
-        implicit include dirs: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include;/usr/local/include;/usr/include]
-      
-      
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
-      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:8 (project)"
-    message: |
-      Parsed C implicit link information:
-        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8']
-        ignore line: []
-        ignore line: [Run Build Command(s): /bin/cmake -E env VERBOSE=1 /bin/make -f Makefile cmTC_1e5c9/fast]
-        ignore line: [make[1]: Entering directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8']
-        ignore line: [/bin/make  -f CMakeFiles/cmTC_1e5c9.dir/build.make CMakeFiles/cmTC_1e5c9.dir/build]
-        ignore line: [make[2]: Entering directory '/home/wi/Programming/map_maker/build/CMakeFiles/CMakeScratch/TryCompile-samzZ8']
-        ignore line: [Building C object CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/bin/cc   -std=gnu99   -v -o CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
-        ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/bin/cc]
-        ignore line: [Target: x86_64-pc-linux-gnu]
-        ignore line: [Configured with: ../gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror]
-        ignore line: [Thread model: posix]
-        ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 16.2.1 20260810 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e5c9.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_1e5c9.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -std=gnu99 -version -o /tmp/cc1xTcm5.s]
-        ignore line: [GNU C99 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)]
-        ignore line: [	compiled by GNU C version 16.2.1 20260810  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
-        ignore line: []
-        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/include-fixed"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../x86_64-pc-linux-gnu/include"]
-        ignore line: [#include "..." search starts here:]
-        ignore line: [#include <...> search starts here:]
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
-        ignore line: [ /usr/local/include]
-        ignore line: [ /usr/include]
-        ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e5c9.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o /tmp/cc1xTcm5.s]
-        ignore line: [GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu99' '-v' '-o' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_1e5c9]
-        ignore line: [/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e5c9.dir/link.txt --verbose=1]
-        ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/bin/cc]
-        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper]
-        ignore line: [Target: x86_64-pc-linux-gnu]
-        ignore line: [Configured with: ../gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror]
-        ignore line: [Thread model: posix]
-        ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 16.2.1 20260810 (GCC) ]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1e5c9' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1e5c9.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2MoboH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1e5c9 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2] ==> ignore
-          arg [-plugin] ==> ignore, skip following value
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> skip value of -plugin
-          arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cc2MoboH.res] ==> ignore
-          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
-          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
-          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
-          arg [-plugin-opt=-pass-through=-lc] ==> ignore
-          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
-          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
-          arg [--build-id] ==> ignore
-          arg [--eh-frame-hdr] ==> ignore
-          arg [--hash-style=gnu] ==> ignore
-          arg [-m] ==> ignore
-          arg [elf_x86_64] ==> ignore
-          arg [-dynamic-linker] ==> ignore, skip following value
-          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
-          arg [-pie] ==> ignore
-          arg [-o] ==> ignore, skip following value
-          arg [cmTC_1e5c9] ==> skip value of -o
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o]
-          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16]
-          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib]
-          arg [-L/lib/../lib] ==> dir [/lib/../lib]
-          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
-          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..]
-          arg [-L/lib] ==> dir [/lib]
-          arg [-L/usr/lib] ==> dir [/usr/lib]
-          arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o] ==> ignore
-          arg [-lgcc] ==> lib [gcc]
-          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
-          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
-          arg [-lc] ==> lib [c]
-          arg [-lgcc] ==> lib [gcc]
-          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o]
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
-        ignore line: [collect2 version 16.2.1 20260810]
-        link line: [/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2MoboH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1e5c9 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/bin/ld]
-        link line: [/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2MoboH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1e5c9 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
-        ignore line: [/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2MoboH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1e5c9 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_1e5c9.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
-        linker tool for 'C': /bin/ld -m;elf_x86_64
-        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
-        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
-        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> [/usr/lib/crtn.o]
-        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/16]
-        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib] ==> [/usr/lib]
-        collapse library dir [/lib/../lib] ==> [/lib]
-        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
-        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..] ==> [/usr/lib]
-        collapse library dir [/lib] ==> [/lib]
-        collapse library dir [/usr/lib] ==> [/usr/lib]
-        implicit libs: [gcc;gcc_s_asneeded;atomic_asneeded;c;gcc;gcc_s_asneeded]
-        implicit objs: [/usr/lib/Scrt1.o;/usr/lib/crti.o;/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o;/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o;/usr/lib/crtn.o]
-        implicit dirs: [/usr/lib/gcc/x86_64-pc-linux-gnu/16;/usr/lib;/lib]
-        implicit fwks: []
-      
-      
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
-      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:8 (project)"
-    message: |
-      Running the C compiler's linker: "/bin/ld" "-v"
-      GNU ld (GNU Binutils) 2.47
 ...

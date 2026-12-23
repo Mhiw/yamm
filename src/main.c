@@ -1,3 +1,4 @@
+#include "shape.h"
 #include "renderer.h"
 
 #include <SDL2/SDL.h>
@@ -10,6 +11,8 @@ state_t state;
 
 int main(void) {
 	state.m_renderer = renderer_create_renderer(640, 480);
+
+	shape_t *c = shape_construct(&(float){0.5f}, &(float){0.5f}, 1, 0.5, ST_CIRCLE);
 
 	int running = 1;
 	while(running) {

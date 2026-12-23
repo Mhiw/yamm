@@ -57,10 +57,10 @@ RM = /bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/wi/Programming/map_maker
+CMAKE_SOURCE_DIR = /home/wi/Programming/yamm
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/wi/Programming/map_maker/build
+CMAKE_BINARY_DIR = /home/wi/Programming/yamm/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/map_maker/build/CMakeFiles /home/wi/Programming/map_maker/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/yamm/build/CMakeFiles /home/wi/Programming/yamm/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/map_maker/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/yamm/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -117,17 +117,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named MAPMAKER
+# Target rules for targets named YAMM
 
 # Build rule for target.
-MAPMAKER: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 MAPMAKER
-.PHONY : MAPMAKER
+YAMM: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 YAMM
+.PHONY : YAMM
 
 # fast build rule for target.
-MAPMAKER/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/build
-.PHONY : MAPMAKER/fast
+YAMM/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/build
+.PHONY : YAMM/fast
 
 #=============================================================================
 # Convenience rules to build test dependencies.
@@ -142,7 +142,7 @@ deps/src/stb_image_write.o: deps/src/stb_image_write.c.o
 
 # target to build an object file
 deps/src/stb_image_write.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/deps/src/stb_image_write.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/deps/src/stb_image_write.c.o
 .PHONY : deps/src/stb_image_write.c.o
 
 deps/src/stb_image_write.i: deps/src/stb_image_write.c.i
@@ -150,7 +150,7 @@ deps/src/stb_image_write.i: deps/src/stb_image_write.c.i
 
 # target to preprocess a source file
 deps/src/stb_image_write.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/deps/src/stb_image_write.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/deps/src/stb_image_write.c.i
 .PHONY : deps/src/stb_image_write.c.i
 
 deps/src/stb_image_write.s: deps/src/stb_image_write.c.s
@@ -158,7 +158,7 @@ deps/src/stb_image_write.s: deps/src/stb_image_write.c.s
 
 # target to generate assembly for a file
 deps/src/stb_image_write.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/deps/src/stb_image_write.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/deps/src/stb_image_write.c.s
 .PHONY : deps/src/stb_image_write.c.s
 
 src/main.o: src/main.c.o
@@ -166,7 +166,7 @@ src/main.o: src/main.c.o
 
 # target to build an object file
 src/main.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/main.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/main.c.o
 .PHONY : src/main.c.o
 
 src/main.i: src/main.c.i
@@ -174,7 +174,7 @@ src/main.i: src/main.c.i
 
 # target to preprocess a source file
 src/main.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/main.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/main.c.i
 .PHONY : src/main.c.i
 
 src/main.s: src/main.c.s
@@ -182,7 +182,7 @@ src/main.s: src/main.c.s
 
 # target to generate assembly for a file
 src/main.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/main.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/main.c.s
 .PHONY : src/main.c.s
 
 src/map.o: src/map.c.o
@@ -190,7 +190,7 @@ src/map.o: src/map.c.o
 
 # target to build an object file
 src/map.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/map.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/map.c.o
 .PHONY : src/map.c.o
 
 src/map.i: src/map.c.i
@@ -198,7 +198,7 @@ src/map.i: src/map.c.i
 
 # target to preprocess a source file
 src/map.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/map.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/map.c.i
 .PHONY : src/map.c.i
 
 src/map.s: src/map.c.s
@@ -206,7 +206,7 @@ src/map.s: src/map.c.s
 
 # target to generate assembly for a file
 src/map.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/map.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/map.c.s
 .PHONY : src/map.c.s
 
 src/renderer.o: src/renderer.c.o
@@ -214,7 +214,7 @@ src/renderer.o: src/renderer.c.o
 
 # target to build an object file
 src/renderer.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/renderer.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/renderer.c.o
 .PHONY : src/renderer.c.o
 
 src/renderer.i: src/renderer.c.i
@@ -222,7 +222,7 @@ src/renderer.i: src/renderer.c.i
 
 # target to preprocess a source file
 src/renderer.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/renderer.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/renderer.c.i
 .PHONY : src/renderer.c.i
 
 src/renderer.s: src/renderer.c.s
@@ -230,8 +230,32 @@ src/renderer.s: src/renderer.c.s
 
 # target to generate assembly for a file
 src/renderer.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/src/renderer.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/renderer.c.s
 .PHONY : src/renderer.c.s
+
+src/shape.o: src/shape.c.o
+.PHONY : src/shape.o
+
+# target to build an object file
+src/shape.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/shape.c.o
+.PHONY : src/shape.c.o
+
+src/shape.i: src/shape.c.i
+.PHONY : src/shape.i
+
+# target to preprocess a source file
+src/shape.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/shape.c.i
+.PHONY : src/shape.c.i
+
+src/shape.s: src/shape.c.s
+.PHONY : src/shape.s
+
+# target to generate assembly for a file
+src/shape.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/src/shape.c.s
+.PHONY : src/shape.c.s
 
 # Help Target
 help:
@@ -241,7 +265,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... MAPMAKER"
+	@echo "... YAMM"
 	@echo "... deps/src/stb_image_write.o"
 	@echo "... deps/src/stb_image_write.i"
 	@echo "... deps/src/stb_image_write.s"
@@ -254,6 +278,9 @@ help:
 	@echo "... src/renderer.o"
 	@echo "... src/renderer.i"
 	@echo "... src/renderer.s"
+	@echo "... src/shape.o"
+	@echo "... src/shape.i"
+	@echo "... src/shape.s"
 .PHONY : help
 
 

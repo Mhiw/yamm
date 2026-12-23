@@ -1,0 +1,1 @@
+/bin/cc -g -Wl,--dependency-file=CMakeFiles/YAMM.dir/link.d CMakeFiles/YAMM.dir/deps/src/stb_image_write.c.o CMakeFiles/YAMM.dir/src/main.c.o CMakeFiles/YAMM.dir/src/map.c.o CMakeFiles/YAMM.dir/src/renderer.c.o CMakeFiles/YAMM.dir/src/shape.c.o -o YAMM  /usr/lib/libSDL2main.a /usr/lib/libSDL2-2.0.so.0.3200.74 /usr/lib/libSDL2_image.so /usr/lib/libSDL2_ttf.so -lm

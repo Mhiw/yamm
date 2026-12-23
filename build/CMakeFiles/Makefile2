@@ -54,20 +54,20 @@ RM = /bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/wi/Programming/map_maker
+CMAKE_SOURCE_DIR = /home/wi/Programming/yamm
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/wi/Programming/map_maker/build
+CMAKE_BINARY_DIR = /home/wi/Programming/yamm/build
 
 #=============================================================================
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/MAPMAKER.dir/all
+all: CMakeFiles/YAMM.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/MAPMAKER.dir/codegen
+codegen: CMakeFiles/YAMM.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -75,40 +75,40 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/MAPMAKER.dir/clean
+clean: CMakeFiles/YAMM.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/MAPMAKER.dir
+# Target rules for target CMakeFiles/YAMM.dir
 
 # All Build rule for target.
-CMakeFiles/MAPMAKER.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wi/Programming/map_maker/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target MAPMAKER"
-.PHONY : CMakeFiles/MAPMAKER.dir/all
+CMakeFiles/YAMM.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wi/Programming/yamm/build/CMakeFiles --progress-num=1,2,3,4,5,6 "Built target YAMM"
+.PHONY : CMakeFiles/YAMM.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/MAPMAKER.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/map_maker/build/CMakeFiles 5
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/MAPMAKER.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/map_maker/build/CMakeFiles 0
-.PHONY : CMakeFiles/MAPMAKER.dir/rule
+CMakeFiles/YAMM.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/yamm/build/CMakeFiles 6
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/YAMM.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/wi/Programming/yamm/build/CMakeFiles 0
+.PHONY : CMakeFiles/YAMM.dir/rule
 
 # Convenience name for target.
-MAPMAKER: CMakeFiles/MAPMAKER.dir/rule
-.PHONY : MAPMAKER
+YAMM: CMakeFiles/YAMM.dir/rule
+.PHONY : YAMM
 
 # codegen rule for target.
-CMakeFiles/MAPMAKER.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wi/Programming/map_maker/build/CMakeFiles --progress-num=1,2,3,4,5 "Finished codegen for target MAPMAKER"
-.PHONY : CMakeFiles/MAPMAKER.dir/codegen
+CMakeFiles/YAMM.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wi/Programming/yamm/build/CMakeFiles --progress-num=1,2,3,4,5,6 "Finished codegen for target YAMM"
+.PHONY : CMakeFiles/YAMM.dir/codegen
 
 # clean rule for target.
-CMakeFiles/MAPMAKER.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MAPMAKER.dir/build.make CMakeFiles/MAPMAKER.dir/clean
-.PHONY : CMakeFiles/MAPMAKER.dir/clean
+CMakeFiles/YAMM.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YAMM.dir/build.make CMakeFiles/YAMM.dir/clean
+.PHONY : CMakeFiles/YAMM.dir/clean
 
 #=============================================================================
 # Targets to build the dependencies of tests.

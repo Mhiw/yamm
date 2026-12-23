@@ -1,26 +1,32 @@
 [
 {
-  "directory": "/home/wi/Programming/map_maker/build",
-  "command": "/bin/cc  -I/home/wi/Programming/map_maker/include -I/home/wi/Programming/map_maker/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/MAPMAKER.dir/deps/src/stb_image_write.c.o -c /home/wi/Programming/map_maker/deps/src/stb_image_write.c",
-  "file": "/home/wi/Programming/map_maker/deps/src/stb_image_write.c",
-  "output": "CMakeFiles/MAPMAKER.dir/deps/src/stb_image_write.c.o"
+  "directory": "/home/wi/Programming/yamm/build",
+  "command": "/bin/cc  -I/home/wi/Programming/yamm/include -I/home/wi/Programming/yamm/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/YAMM.dir/deps/src/stb_image_write.c.o -c /home/wi/Programming/yamm/deps/src/stb_image_write.c",
+  "file": "/home/wi/Programming/yamm/deps/src/stb_image_write.c",
+  "output": "CMakeFiles/YAMM.dir/deps/src/stb_image_write.c.o"
 },
 {
-  "directory": "/home/wi/Programming/map_maker/build",
-  "command": "/bin/cc  -I/home/wi/Programming/map_maker/include -I/home/wi/Programming/map_maker/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/MAPMAKER.dir/src/main.c.o -c /home/wi/Programming/map_maker/src/main.c",
-  "file": "/home/wi/Programming/map_maker/src/main.c",
-  "output": "CMakeFiles/MAPMAKER.dir/src/main.c.o"
+  "directory": "/home/wi/Programming/yamm/build",
+  "command": "/bin/cc  -I/home/wi/Programming/yamm/include -I/home/wi/Programming/yamm/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/YAMM.dir/src/main.c.o -c /home/wi/Programming/yamm/src/main.c",
+  "file": "/home/wi/Programming/yamm/src/main.c",
+  "output": "CMakeFiles/YAMM.dir/src/main.c.o"
 },
 {
-  "directory": "/home/wi/Programming/map_maker/build",
-  "command": "/bin/cc  -I/home/wi/Programming/map_maker/include -I/home/wi/Programming/map_maker/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/MAPMAKER.dir/src/map.c.o -c /home/wi/Programming/map_maker/src/map.c",
-  "file": "/home/wi/Programming/map_maker/src/map.c",
-  "output": "CMakeFiles/MAPMAKER.dir/src/map.c.o"
+  "directory": "/home/wi/Programming/yamm/build",
+  "command": "/bin/cc  -I/home/wi/Programming/yamm/include -I/home/wi/Programming/yamm/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/YAMM.dir/src/map.c.o -c /home/wi/Programming/yamm/src/map.c",
+  "file": "/home/wi/Programming/yamm/src/map.c",
+  "output": "CMakeFiles/YAMM.dir/src/map.c.o"
 },
 {
-  "directory": "/home/wi/Programming/map_maker/build",
-  "command": "/bin/cc  -I/home/wi/Programming/map_maker/include -I/home/wi/Programming/map_maker/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/MAPMAKER.dir/src/renderer.c.o -c /home/wi/Programming/map_maker/src/renderer.c",
-  "file": "/home/wi/Programming/map_maker/src/renderer.c",
-  "output": "CMakeFiles/MAPMAKER.dir/src/renderer.c.o"
+  "directory": "/home/wi/Programming/yamm/build",
+  "command": "/bin/cc  -I/home/wi/Programming/yamm/include -I/home/wi/Programming/yamm/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/YAMM.dir/src/renderer.c.o -c /home/wi/Programming/yamm/src/renderer.c",
+  "file": "/home/wi/Programming/yamm/src/renderer.c",
+  "output": "CMakeFiles/YAMM.dir/src/renderer.c.o"
+},
+{
+  "directory": "/home/wi/Programming/yamm/build",
+  "command": "/bin/cc  -I/home/wi/Programming/yamm/include -I/home/wi/Programming/yamm/deps/include -isystem /usr/include/SDL2 -g -std=gnu99 -Wall -Wextra -Wpedantic -o CMakeFiles/YAMM.dir/src/shape.c.o -c /home/wi/Programming/yamm/src/shape.c",
+  "file": "/home/wi/Programming/yamm/src/shape.c",
+  "output": "CMakeFiles/YAMM.dir/src/shape.c.o"
 }
 ]
