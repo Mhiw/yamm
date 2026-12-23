@@ -1,3 +1,0 @@
-/home/wi/Programming/yamm/build/CMakeFiles/YAMM.dir
-/home/wi/Programming/yamm/build/CMakeFiles/edit_cache.dir
-/home/wi/Programming/yamm/build/CMakeFiles/rebuild_cache.dir
