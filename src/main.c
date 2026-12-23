@@ -25,6 +25,16 @@ int main(void) {
 		
 		renderer_clear(state.m_renderer, 0xff111111);
 
+		for(int i = 0; i < 640; ++i) {
+			for(int j = 0; j < 480; ++j) {
+				float x = (float)i / 640.0f;
+				float y = (float)j / 480.0f;
+				if(shape_intersect_point(c, x, y)) { 
+					renderer_plot(state.m_renderer, i, j, 0xffffffff);
+				}
+			}
+		}
+
 		renderer_display(state.m_renderer);
 	}
 
